@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "图片扫描",
+    "description": "把纸张或文档图片变成白底黑字的扫描件，自动清理阴影并保留证件照、彩色印章和徽标的颜色。安装后，在对话中让 agent 调用 scan_image 处理单张图片或整个文件夹。需要 Python 3、Pillow 和 NumPy；DSH 桌面版通常自带。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Image scanner",
+    "description": "Turn paper and document photos into clean white-and-black scans, removing shadows while keeping ID photos, colored stamps, and emblems in color. After installation, ask the agent to use the scan_image tool on one image or a whole folder. Requires Python 3 with Pillow and NumPy (usually bundled with DSH Desktop)."
+  }
+}
